@@ -94,4 +94,22 @@ Os critérios de avaliação e cronograma detalhado serão disponibilizados ao l
 
 ## Uso de Inteligência Artificial
 
-Em conformidade com a Política de Uso Responsável da IA da FT/UnB, declara-se que este material foi elaborado com apoio de ferramentas de inteligência artificial generativa (Claude, ChatGPT e Gemini), sob revisão e responsabilidade do professor.
+Em conformidade com a Política de Integridade Acadêmica e Uso Responsável da Inteligência Artificial da Faculdade de Tecnologia (FT/UnB), aprovada pelo Conselho da FT em 30/09/2026, e com a Resolução CNE/CP nº 1/2026, estabelecem-se as seguintes diretrizes:
+
+### Declaração Docente
+Declara-se que este material foi elaborado com apoio de ferramentas de inteligência artificial generativa (Claude, ChatGPT e Gemini), sob revisão e responsabilidade do professor, em conformidade com o art. 14, § 2º, da Resolução CNE/CP nº 1/2026.
+
+### Diretrizes para os Estudantes
+- **Regime Geral da Disciplina:** o uso de ferramentas de IA generativa é **permitido** como instrumento de apoio ao aprendizado nas atividades da disciplina (pesquisa conceitual, esclarecimento de dúvidas, interpretação de resultados e suporte à redação técnica).
+- **Declaração de Uso de IA Generativa:** quando houver influência relevante da IA sobre o conteúdo, a metodologia, a programação, a análise, a interpretação, os resultados ou as conclusões de uma entrega, o estudante deve incluir a Declaração de Uso de IA Generativa.
+- **Atividades com Restrição ou Vedação:** nenhuma atividade possui restrição ou vedação específica.
+- **Provas e Avaliações Individuais:** o uso de IA é **vedado**, salvo indicação expressa no enunciado.
+- **Responsabilidade Acadêmica:** o estudante é o único responsável pela exatidão técnica, pela autoria e pela originalidade de suas entregas.
+- **Condutas Vedadas:**
+  - Fabricar, adulterar ou simular dados, resultados, saídas de comandos ou evidências;
+  - Apresentar análises e conclusões elaboradas com o uso de IA sem reflexão, revisão ou contribuição intelectual própria;
+  - Inserir dados sensíveis, credenciais de acesso ou informações confidenciais em plataformas públicas de IA.
+
+### Garantias Institucionais
+- **Sem perfilização e monitoramento:** não são utilizados reconhecimento de emoções, *proctoring* ou perfilização de estudantes (Resolução CNE/CP nº 1/2026, art. 41).
+- **Resolução completa:** Diretrizes para a Utilização da Inteligência Artificial – IA na Educação Brasileira, em todos os níveis, etapas e modalidades de ensino. [acesse a resolução](https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf)
