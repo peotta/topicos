@@ -64,13 +64,36 @@ O conteúdo alia fundamentos teóricos a aplicações práticas, preparando o al
 
 ## Atividades e Avaliações
 
+> [!CAUTION]
+> **Prazos sem tolerância**
+> - **Relatórios dos seminários (RS):** entrega individual pelo Teams até o encontro seguinte ao seminário (7 dias). **Relatório fora do prazo não é aceito e recebe nota zero.**
+> - **Trabalho da disciplina (TD):** entrega da versão escrita até 06/07/2027. **Não será aceito trabalho entregue após essa data.**
+
 - Atividades práticas em sala e em laboratório  
 - Estudos de caso reais  
 - Análise de vulnerabilidades e incidentes  
 - Seminários temáticos  
-- Avaliação objetiva e trabalho principal  
+- Relatórios individuais dos seminários  
+- Trabalho da disciplina (artigo no formato SBC) e apresentação: entrega da versão escrita até 06/07/2027. **Não será aceito trabalho entregue após essa data.**  
 
-Os critérios de avaliação e cronograma detalhado serão disponibilizados ao longo do semestre.
+Os critérios de avaliação e o cronograma detalhado estão no plano de ensino da disciplina.
+
+### Relatórios dos seminários (RS)
+
+- **Entrega individual:** cada aluno entrega os próprios relatórios. Não se aceita relatório em grupo.
+- **Quais seminários:** um relatório para cada seminário apresentado pelos **outros grupos**. O seminário do próprio grupo não exige relatório, porque já é avaliado na apresentação.
+- **Tamanho e conteúdo:** no máximo 1 página, com conceitos, contribuições, aplicações e análise crítica.
+- **Onde entregar:** obrigatoriamente pelo **Teams**.
+- **Prazo:** até o encontro seguinte ao seminário (7 dias). **Não se aceita entrega fora do prazo**: o relatório não entregue no prazo recebe nota zero.
+- **Nota RS:** média dos relatórios, calculada sobre o total de seminários menos o seminário do grupo do aluno.
+
+| Seminário | Data | Prazo do relatório |
+|:---------:|:----:|:------------------:|
+| 1 | 08/06/2027 | 15/06/2027 |
+| 2 | 15/06/2027 | 22/06/2027 |
+| 3 | 22/06/2027 | 29/06/2027 |
+| 4 | 29/06/2027 | 06/07/2027 |
+| 5 | 06/07/2027 | 13/07/2027 |
 
 ---
 
