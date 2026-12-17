@@ -469,7 +469,7 @@ Leitura: em um processador com instruções AES-NI, o AES-GCM atingiu cerca de *
 2. Evidências de cada etapa: saída do `xxd` do arquivo cifrado, laço dos modos, blocos do ECB comparados aos do CBC e do CTR, experimentos da Seção 4.6, saída do `aead.py`, HMAC e `openssl speed`.
 3. Tabela de desempenho com **as medições do próprio aluno** e identificação do processador.
 4. Respostas às perguntas da Seção 7.
-5. **Prazo:** até as 23:59 do dia anterior à próxima aula. **Formato:** PDF. **Envio:** individual, pela tarefa no Microsoft Teams.
+5. **Prazo:** até as 23:59 de 28/04/2027 (15 dias após a aula), sem prorrogação. Relatório não entregue no prazo recebe nota zero. **Formato:** PDF. **Envio:** individual, pela tarefa no Microsoft Teams.
 
 ---
 

@@ -669,7 +669,7 @@ Interpretação:
 2. Evidências de cada etapa: versão do OpenSSL, listagem de algoritmos, segredos idênticos do ML-KEM, assinaturas verificadas, `openssl verify` da cadeia, resumo do `s_client` com `Negotiated TLS1.3 group` e saída das mensagens do *handshake*.
 3. Tabelas de tamanhos preenchidas com as **medições do próprio aluno** (e não copiadas deste roteiro).
 4. Respostas às perguntas da Seção 7.
-5. **Prazo:** até as 23:59 do dia anterior à próxima aula. **Formato:** PDF. **Envio:** individual, pela tarefa no Microsoft Teams.
+5. **Prazo:** até as 23:59 de 12/05/2027 (15 dias após a aula), sem prorrogação. Relatório não entregue no prazo recebe nota zero. **Formato:** PDF. **Envio:** individual, pela tarefa no Microsoft Teams.
 
 ---
 

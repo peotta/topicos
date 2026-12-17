@@ -508,7 +508,7 @@ Compare as operações por segundo de assinatura e verificação. Resultado de r
 2. Evidências de cada etapa: *hash* e avalanche, chaves e tamanhos, OAEP (duas cifragens diferentes), assinaturas verificadas e adulteradas, segredos X25519 idênticos, execução completa da cifragem híbrida (com HMAC e assinatura verificados) e medições do Argon2id.
 3. Listagem dos arquivos de **chaves públicas** (`*.pub`), do texto cifrado, do HMAC e das assinaturas. **Não anexe chaves privadas.**
 4. Respostas às perguntas da Seção 7 e análise do sigilo futuro (Seção 4.7).
-5. **Prazo:** até as 23:59 do dia anterior à próxima aula. **Formato:** PDF. **Envio:** individual, pela tarefa no Microsoft Teams.
+5. **Prazo:** até as 23:59 de 05/05/2027 (15 dias após a aula), sem prorrogação. Relatório não entregue no prazo recebe nota zero. **Formato:** PDF. **Envio:** individual, pela tarefa no Microsoft Teams.
 
 ---
 

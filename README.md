@@ -66,15 +66,16 @@ O conteúdo alia fundamentos teóricos a aplicações práticas, preparando o al
 
 > [!CAUTION]
 > **Prazos sem tolerância**
-> - **Relatórios dos seminários (RS):** entrega individual pelo Teams até o encontro seguinte ao seminário (7 dias). **Relatório fora do prazo não é aceito e recebe nota zero.**
-> - **Trabalho da disciplina (TD):** entrega da versão escrita até 06/07/2027. **Não será aceito trabalho entregue após essa data.**
+> - **Laboratórios (AL):** entrega individual pelo Teams até 15 dias após a aula (Aula 5: 28/04/2027, Aula 6: 05/05/2027, Aula 7: 12/05/2027). **Relatório não entregue no prazo recebe nota zero, sem prorrogação.**
+> - **Relatórios dos seminários (RS):** entrega individual pelo Teams até o encontro seguinte ao seminário (7 dias). **Relatório não entregue no prazo recebe nota zero, sem prorrogação.**
+> - **Trabalho da disciplina (TD):** entrega da versão escrita até 06/07/2027. **Não há prorrogação: trabalho entregue após essa data não é aceito.**
 
 - Atividades práticas em sala e em laboratório  
 - Estudos de caso reais  
 - Análise de vulnerabilidades e incidentes  
 - Seminários temáticos  
 - Relatórios individuais dos seminários  
-- Trabalho da disciplina (artigo no formato SBC) e apresentação: entrega da versão escrita até 06/07/2027. **Não será aceito trabalho entregue após essa data.**  
+- Trabalho da disciplina (artigo no formato SBC) e apresentação: entrega da versão escrita até 06/07/2027. **Não há prorrogação: trabalho entregue após essa data não é aceito.**  
 
 Os critérios de avaliação e o cronograma detalhado estão no plano de ensino da disciplina.
 
@@ -84,7 +85,7 @@ Os critérios de avaliação e o cronograma detalhado estão no plano de ensino 
 - **Quais seminários:** um relatório para cada seminário apresentado pelos **outros grupos**. O seminário do próprio grupo não exige relatório, porque já é avaliado na apresentação.
 - **Tamanho e conteúdo:** no máximo 1 página, com conceitos, contribuições, aplicações e análise crítica.
 - **Onde entregar:** obrigatoriamente pelo **Teams**.
-- **Prazo:** até o encontro seguinte ao seminário (7 dias). **Não se aceita entrega fora do prazo**: o relatório não entregue no prazo recebe nota zero.
+- **Prazo:** até o encontro seguinte ao seminário (7 dias). **Não há prorrogação**: o relatório não entregue no prazo recebe nota zero.
 - **Nota RS:** média dos relatórios, calculada sobre o total de seminários menos o seminário do grupo do aluno.
 
 | Seminário | Data | Prazo do relatório |
@@ -94,6 +95,17 @@ Os critérios de avaliação e o cronograma detalhado estão no plano de ensino 
 | 3 | 22/06/2027 | 29/06/2027 |
 | 4 | 29/06/2027 | 06/07/2027 |
 | 5 | 06/07/2027 | 13/07/2027 |
+
+### Laboratórios (AL)
+
+- **Entrega individual:** obrigatoriamente pelo **Teams**, em PDF.
+- **Prazo:** 15 dias após a aula do laboratório. **Não há prorrogação**: o relatório não entregue no prazo recebe nota zero.
+
+| Laboratório | Aula | Prazo do relatório |
+|:-:|:-:|:-:|
+| 01 | Aula 5: 13/04/2027 | 28/04/2027 |
+| 02 | Aula 6: 20/04/2027 | 05/05/2027 |
+| 03 | Aula 7: 27/04/2027 | 12/05/2027 |
 
 ---
 
